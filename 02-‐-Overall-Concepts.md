@@ -1,4 +1,3 @@
-## Overall Concepts
 As stated, this project was designed for a very specific event - 6th grade robot car races.  But it can be easily adapted as long as you understand the basic concepts of how the system works.
 
 ![02 Overall Concept_v2](https://github.com/user-attachments/assets/f582ddf7-3cba-4dab-8166-076e0915a231)
