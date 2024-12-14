@@ -1,5 +1,3 @@
-## Hardware Setup and Sensor Placement
-
 While final placement of a number of components is somewhat arbritrary based on your particular project, the placement of the start and finish line sensors is not and proper operation of the system relies on the sensors being positioned properly.
 <center>
 
