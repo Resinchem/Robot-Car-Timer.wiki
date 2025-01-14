@@ -76,7 +76,7 @@ Once the controller has rebooted and successfully joined the hotspot/WiFi (indic
 
 You will still need to know the controller’s IP address to access the settings page.  However, since the controller is using the phone’s hotspot, the IP address won’t be in your router.  Instead, you'll need to get the IP address from the phone itself.  The method of doing this will vary greatly depending on the version of Android and/or if it is an Apple device.  Check your device's documentation or search online for how to determine the IP address of hotspot-connected devices.
 
-**Special Note on peforming firmware updates**
+**Special Note on performing firmware updates**
 
 While you can use a mobile hotspot for changing the settings and even restarting or resetting the controller, the one thing that you should NOT do when tethered to a mobile hotspot is a firmware update.
 
